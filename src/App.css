@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;
+}
+.app{
+    margin: 20px;
+}
+.addList input{
+    padding: 4px;
+    width: 260px;
+    outline: none;
+    border: 2px solid #888;
+    background-color: #fbfcf4;
+    border-radius: 5px 0 0 5px;
+
+}
+.addList button{
+    border: none;
+    padding: 6px;
+    background-color: #555;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+}
+.addList button:hover{
+    background-color: #333;
+}
+.list{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+
+.list li span{
+    display: inline-block;
+    width: 240px;
+}
+.list li input[type="text"]{
+    width: 240px;
+}
+.list li input[type="checkbox"]{
+    
+    font-size: 18px;
+}
+.list li button{
+    font-size: 16px;
+    width: 30px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+}
+.list li .del{
+    cursor: pointer;
+    color: red;
+ 
+}
+.list li .edit{
+    cursor: pointer;
+    color: rgb(55, 100, 11);
+    
+
+}
+.list li .save{
+    cursor: pointer;
+    color: #093b82;
+
+}
